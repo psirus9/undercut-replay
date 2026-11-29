@@ -10,11 +10,11 @@
    "laps": 58,
    "score": 76,
    "tier": "Worth It",
-   "front_pct": 82,
-   "pack_pct": 73,
+   "front_pct": 83,
+   "pack_pct": 74,
    "action_meter": 3,
    "suspense_meter": 5,
-   "chaos_meter": 3,
+   "chaos_meter": 4,
    "advice": {
     "kind": "skip",
     "from": 44,
@@ -58,24 +58,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": -0.05,
-      "pts": -0.008,
+      "z": -0.04,
+      "pts": -0.006,
       "stat": "1.32 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.15,
-      "pts": -0.017,
+      "z": -0.13,
+      "pts": -0.014,
       "stat": "2.9 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.81,
-      "pts": -0.081,
+      "z": -0.8,
+      "pts": -0.08,
       "stat": "0.00 passes per lap in the final quarter"
      },
      {
@@ -90,47 +90,47 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": 0.42,
-      "pts": 0.029,
+      "z": 0.45,
+      "pts": 0.032,
       "stat": "Closest gap at the front late on: 3.0s. Winning margin: 3.0s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": -0.23,
-      "pts": -0.037,
+      "z": -0.22,
+      "pts": -0.035,
       "stat": "0 safety cars, 3 VSCs, 3 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": 1.44,
-      "pts": 0.101,
+      "z": 1.47,
+      "pts": 0.103,
       "stat": "Biggest climb by a top-six finisher: 14 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -0.11,
-      "pts": -0.006,
+      "z": -0.1,
+      "pts": -0.005,
       "stat": "3 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": 0.93,
-      "pts": 0.056,
+      "z": 0.95,
+      "pts": 0.057,
       "stat": "Championship very close afterwards"
      }
     ],
-    "raw": 0.134,
+    "raw": 0.149,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -142,10 +142,10 @@
    "locality": "Shanghai",
    "country": "China",
    "laps": 56,
-   "score": 71,
+   "score": 72,
    "tier": "Worth It",
-   "front_pct": 62,
-   "pack_pct": 71,
+   "front_pct": 63,
+   "pack_pct": 72,
    "action_meter": 4,
    "suspense_meter": 4,
    "chaos_meter": 3,
@@ -189,55 +189,55 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": 0.5,
-      "pts": 0.08,
+      "z": 0.52,
+      "pts": 0.083,
       "stat": "1.98 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": 0.44,
-      "pts": 0.048,
+      "z": 0.46,
+      "pts": 0.051,
       "stat": "3.6 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.53,
-      "pts": -0.053,
+      "z": -0.51,
+      "pts": -0.051,
       "stat": "0.29 passes per lap in the final quarter"
      },
      {
       "key": "front_fight",
       "label": "Fight at the front",
       "weight": 0.22,
-      "z": 0.43,
-      "pts": 0.095,
+      "z": 0.44,
+      "pts": 0.097,
       "stat": "1 lead change on track, 18 passes for podium places, top three nose to tail (under a second) on about 34% of laps"
      },
      {
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -0.21,
-      "pts": -0.015,
+      "z": -0.17,
+      "pts": -0.012,
       "stat": "Closest gap at the front late on: 5.5s. Winning margin: 5.5s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": -0.53,
-      "pts": -0.085,
+      "z": -0.52,
+      "pts": -0.083,
       "stat": "1 safety car, 0 VSCs, 3 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.22,
+      "z": -0.21,
       "pts": -0.015,
       "stat": "Biggest climb by a top-six finisher: 5 places"
      },
@@ -245,23 +245,23 @@
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -0.11,
-      "pts": -0.006,
+      "z": -0.1,
+      "pts": -0.005,
       "stat": "3 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": 1.05,
-      "pts": 0.063,
+      "z": 1.06,
+      "pts": 0.064,
       "stat": "Championship very close afterwards"
      }
     ],
-    "raw": 0.112,
+    "raw": 0.127,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -274,8 +274,8 @@
    "country": "Japan",
    "laps": 53,
    "score": 80,
-   "tier": "Worth It",
-   "front_pct": 29,
+   "tier": "Must Watch",
+   "front_pct": 33,
    "pack_pct": 80,
    "action_meter": 5,
    "suspense_meter": 2,
@@ -319,24 +319,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": 0.96,
-      "pts": 0.154,
+      "z": 0.98,
+      "pts": 0.157,
       "stat": "2.53 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": 1.63,
-      "pts": 0.179,
+      "z": 1.65,
+      "pts": 0.181,
       "stat": "5.2 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": 1.1,
-      "pts": 0.11,
+      "z": 1.12,
+      "pts": 0.112,
       "stat": "1.93 passes per lap in the final quarter"
      },
      {
@@ -351,16 +351,16 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -1.18,
-      "pts": -0.083,
+      "z": -1.12,
+      "pts": -0.078,
       "stat": "Closest gap at the front late on: 11.9s. Winning margin: 13.7s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": -0.53,
-      "pts": -0.085,
+      "z": -0.52,
+      "pts": -0.083,
       "stat": "1 safety car, 0 VSCs, 2 retirements"
      },
      {
@@ -375,7 +375,7 @@
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -1.38,
+      "z": -1.37,
       "pts": -0.069,
       "stat": "Everyone in the top ten ran the same tyre strategy"
      },
@@ -383,15 +383,15 @@
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": 0.85,
-      "pts": 0.051,
+      "z": 0.87,
+      "pts": 0.052,
       "stat": "Championship very close afterwards"
      }
     ],
-    "raw": 0.233,
+    "raw": 0.25,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -403,10 +403,10 @@
    "locality": "Miami",
    "country": "USA",
    "laps": 57,
-   "score": 69,
+   "score": 70,
    "tier": "Worth It",
    "front_pct": 87,
-   "pack_pct": 53,
+   "pack_pct": 54,
    "action_meter": 4,
    "suspense_meter": 5,
    "chaos_meter": 3,
@@ -451,63 +451,63 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": 0.47,
-      "pts": 0.075,
+      "z": 0.48,
+      "pts": 0.077,
       "stat": "1.94 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.62,
-      "pts": -0.068,
+      "z": -0.6,
+      "pts": -0.066,
       "stat": "2.2 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": 0.38,
-      "pts": 0.038,
+      "z": 0.4,
+      "pts": 0.04,
       "stat": "1.20 passes per lap in the final quarter"
      },
      {
       "key": "front_fight",
       "label": "Fight at the front",
       "weight": 0.22,
-      "z": 0.57,
-      "pts": 0.125,
+      "z": 0.58,
+      "pts": 0.128,
       "stat": "4 lead changes on track, 16 passes for podium places, top three nose to tail (under a second) on about 35% of laps"
      },
      {
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": 0.33,
-      "pts": 0.023,
+      "z": 0.36,
+      "pts": 0.025,
       "stat": "Closest gap at the front late on: 1.7s. Winning margin: 3.3s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": -0.53,
-      "pts": -0.085,
+      "z": -0.52,
+      "pts": -0.083,
       "stat": "1 safety car, 0 VSCs, 4 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.41,
-      "pts": -0.029,
+      "z": -0.4,
+      "pts": -0.028,
       "stat": "Biggest climb by a top-six finisher: 4 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -1.38,
+      "z": -1.37,
       "pts": -0.069,
       "stat": "Everyone in the top ten ran the same tyre strategy"
      },
@@ -515,15 +515,15 @@
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": 0.43,
-      "pts": 0.026,
+      "z": 0.45,
+      "pts": 0.027,
       "stat": "Championship very close afterwards"
      }
     ],
-    "raw": 0.036,
+    "raw": 0.052,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -535,10 +535,10 @@
    "locality": "Montreal",
    "country": "Canada",
    "laps": 68,
-   "score": 73,
+   "score": 74,
    "tier": "Worth It",
-   "front_pct": 71,
-   "pack_pct": 29,
+   "front_pct": 72,
+   "pack_pct": 30,
    "action_meter": 2,
    "suspense_meter": 4,
    "chaos_meter": 4,
@@ -588,79 +588,79 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": -0.28,
-      "pts": -0.045,
+      "z": -0.27,
+      "pts": -0.043,
       "stat": "1.03 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.73,
-      "pts": -0.08,
+      "z": -0.71,
+      "pts": -0.078,
       "stat": "2.1 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.52,
-      "pts": -0.052,
+      "z": -0.5,
+      "pts": -0.05,
       "stat": "0.29 passes per lap in the final quarter"
      },
      {
       "key": "front_fight",
       "label": "Fight at the front",
       "weight": 0.22,
-      "z": 1.37,
-      "pts": 0.301,
+      "z": 1.39,
+      "pts": 0.306,
       "stat": "11 lead changes on track, 13 passes for podium places, top three nose to tail (under a second) on about 68% of laps"
      },
      {
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -0.92,
-      "pts": -0.064,
+      "z": -0.86,
+      "pts": -0.06,
       "stat": "Closest gap at the front late on: 8.8s. Winning margin: 10.8s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": 0.37,
-      "pts": 0.059,
+      "z": 0.39,
+      "pts": 0.062,
       "stat": "0 safety cars, 3 VSCs, 5 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.41,
-      "pts": -0.029,
+      "z": -0.4,
+      "pts": -0.028,
       "stat": "Biggest climb by a top-six finisher: 4 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": 1.15,
-      "pts": 0.057,
+      "z": 1.17,
+      "pts": 0.058,
       "stat": "5 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -0.46,
-      "pts": -0.028,
+      "z": -0.42,
+      "pts": -0.025,
       "stat": "Championship fairly close afterwards"
      }
     ],
-    "raw": 0.12,
+    "raw": 0.14,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -672,10 +672,10 @@
    "locality": "Monte Carlo",
    "country": "Monaco",
    "laps": 78,
-   "score": 49,
+   "score": 50,
    "tier": "Worth It",
-   "front_pct": 13,
-   "pack_pct": 40,
+   "front_pct": 15,
+   "pack_pct": 41,
    "action_meter": 1,
    "suspense_meter": 1,
    "chaos_meter": 5,
@@ -726,71 +726,71 @@
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.31,
-      "pts": -0.034,
+      "z": -0.28,
+      "pts": -0.031,
       "stat": "2.7 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.81,
-      "pts": -0.081,
+      "z": -0.8,
+      "pts": -0.08,
       "stat": "0.00 passes per lap in the final quarter"
      },
      {
       "key": "front_fight",
       "label": "Fight at the front",
       "weight": 0.22,
-      "z": -0.65,
-      "pts": -0.143,
+      "z": -0.66,
+      "pts": -0.145,
       "stat": "0 lead changes on track, 0 passes for podium places, top three nose to tail (under a second) on about 2% of laps"
      },
      {
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -0.84,
-      "pts": -0.059,
+      "z": -0.79,
+      "pts": -0.055,
       "stat": "Closest gap at the front late on: 10.0s. Winning margin: 10.0s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": 2.47,
-      "pts": 0.395,
+      "z": 2.5,
+      "pts": 0.4,
       "stat": "2 safety cars, 0 VSCs, 1 red flag, 7 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": 0.52,
-      "pts": 0.036,
+      "z": 0.53,
+      "pts": 0.037,
       "stat": "Biggest climb by a top-six finisher: 9 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -0.74,
-      "pts": -0.037,
+      "z": -0.73,
+      "pts": -0.036,
       "stat": "2 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.35,
-      "pts": -0.081,
+      "z": -1.29,
+      "pts": -0.077,
       "stat": "Little title pressure"
      }
     ],
-    "raw": -0.178,
+    "raw": -0.162,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -802,9 +802,9 @@
    "locality": "Barcelona",
    "country": "Spain",
    "laps": 66,
-   "score": 7,
+   "score": 11,
    "tier": "Snoozer",
-   "front_pct": 9,
+   "front_pct": 11,
    "pack_pct": 4,
    "action_meter": 1,
    "suspense_meter": 1,
@@ -854,24 +854,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": -0.54,
-      "pts": -0.086,
+      "z": -0.53,
+      "pts": -0.085,
       "stat": "0.72 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -1.21,
-      "pts": -0.133,
+      "z": -1.18,
+      "pts": -0.13,
       "stat": "1.5 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.58,
-      "pts": -0.058,
+      "z": -0.56,
+      "pts": -0.056,
       "stat": "0.24 passes per lap in the final quarter"
      },
      {
@@ -886,47 +886,47 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -1.27,
-      "pts": -0.089,
+      "z": -1.22,
+      "pts": -0.085,
       "stat": "Closest gap at the front late on: 13.0s. Winning margin: 19.6s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": 0.07,
-      "pts": 0.011,
+      "z": 0.09,
+      "pts": 0.014,
       "stat": "0 safety cars, 2 VSCs, 7 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.78,
-      "pts": -0.055,
+      "z": -0.77,
+      "pts": -0.054,
       "stat": "Biggest climb by a top-six finisher: 2 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": 1.15,
-      "pts": 0.057,
+      "z": 1.17,
+      "pts": 0.058,
       "stat": "5 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -0.39,
-      "pts": -0.023,
+      "z": -0.34,
+      "pts": -0.02,
       "stat": "Championship fairly close afterwards"
      }
     ],
-    "raw": -0.453,
+    "raw": -0.438,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -938,10 +938,10 @@
    "locality": "Spielberg",
    "country": "Austria",
    "laps": 71,
-   "score": 31,
+   "score": 33,
    "tier": "Worth It",
-   "front_pct": 84,
-   "pack_pct": 20,
+   "front_pct": 85,
+   "pack_pct": 22,
    "action_meter": 1,
    "suspense_meter": 5,
    "chaos_meter": 3,
@@ -993,24 +993,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": -0.27,
-      "pts": -0.043,
+      "z": -0.26,
+      "pts": -0.042,
       "stat": "1.05 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.99,
-      "pts": -0.109,
+      "z": -0.97,
+      "pts": -0.107,
       "stat": "1.8 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.65,
-      "pts": -0.065,
+      "z": -0.63,
+      "pts": -0.063,
       "stat": "0.17 passes per lap in the final quarter"
      },
      {
@@ -1025,23 +1025,23 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": 1.01,
-      "pts": 0.071,
+      "z": 1.03,
+      "pts": 0.072,
       "stat": "Closest gap at the front late on: 1.6s. Winning margin: 1.6s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": -0.53,
-      "pts": -0.085,
+      "z": -0.52,
+      "pts": -0.083,
       "stat": "0 safety cars, 2 VSCs, 4 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.59,
+      "z": -0.58,
       "pts": -0.041,
       "stat": "Biggest climb by a top-six finisher: 3 places"
      },
@@ -1049,23 +1049,23 @@
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": 0.52,
-      "pts": 0.026,
+      "z": 0.54,
+      "pts": 0.027,
       "stat": "4 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -0.35,
-      "pts": -0.021,
+      "z": -0.3,
+      "pts": -0.018,
       "stat": "Championship fairly close afterwards"
      }
     ],
-    "raw": -0.295,
+    "raw": -0.282,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -1077,10 +1077,10 @@
    "locality": "Silverstone",
    "country": "UK",
    "laps": 52,
-   "score": 64,
+   "score": 67,
    "tier": "Worth It",
    "front_pct": 7,
-   "pack_pct": 42,
+   "pack_pct": 48,
    "action_meter": 3,
    "suspense_meter": 1,
    "chaos_meter": 5,
@@ -1122,24 +1122,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": 0.3,
-      "pts": 0.048,
+      "z": 0.31,
+      "pts": 0.05,
       "stat": "1.74 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.68,
-      "pts": -0.075,
+      "z": -0.66,
+      "pts": -0.073,
       "stat": "2.2 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.58,
-      "pts": -0.058,
+      "z": -0.57,
+      "pts": -0.057,
       "stat": "0.23 passes per lap in the final quarter"
      },
      {
@@ -1154,47 +1154,47 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -1.6,
-      "pts": -0.112,
+      "z": -1.53,
+      "pts": -0.107,
       "stat": "Closest gap at the front late on: 20.2s. Winning margin: 20.2s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": 1.87,
-      "pts": 0.299,
+      "z": 1.9,
+      "pts": 0.304,
       "stat": "2 safety cars, 2 VSCs, 3 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.41,
-      "pts": -0.029,
+      "z": -0.4,
+      "pts": -0.028,
       "stat": "Biggest climb by a top-six finisher: 4 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -0.11,
-      "pts": -0.006,
+      "z": -0.1,
+      "pts": -0.005,
       "stat": "3 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": 0.23,
-      "pts": 0.014,
+      "z": 0.26,
+      "pts": 0.016,
       "stat": "Championship fairly close afterwards"
      }
     ],
-    "raw": 0.033,
+    "raw": 0.05,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -1269,79 +1269,79 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": 0.37,
-      "pts": 0.059,
+      "z": 0.39,
+      "pts": 0.062,
       "stat": "1.82 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": 0.77,
-      "pts": 0.085,
+      "z": 0.79,
+      "pts": 0.087,
       "stat": "4.1 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.45,
-      "pts": -0.045,
+      "z": -0.43,
+      "pts": -0.043,
       "stat": "0.36 passes per lap in the final quarter"
      },
      {
       "key": "front_fight",
       "label": "Fight at the front",
       "weight": 0.22,
-      "z": 0.39,
-      "pts": 0.086,
+      "z": 0.4,
+      "pts": 0.088,
       "stat": "2 lead changes on track, 6 passes for podium places, top three nose to tail (under a second) on about 56% of laps"
      },
      {
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": 0.83,
-      "pts": 0.058,
+      "z": 0.85,
+      "pts": 0.06,
       "stat": "Closest gap at the front late on: 0.8s. Winning margin: 2.0s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": 0.07,
-      "pts": 0.011,
+      "z": 0.09,
+      "pts": 0.014,
       "stat": "1 safety car, 2 VSCs, 3 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": 1.63,
-      "pts": 0.114,
+      "z": 1.65,
+      "pts": 0.116,
       "stat": "Biggest climb by a top-six finisher: 15 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": 0.52,
-      "pts": 0.026,
+      "z": 0.54,
+      "pts": 0.027,
       "stat": "4 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -0.54,
-      "pts": -0.032,
+      "z": -0.49,
+      "pts": -0.029,
       "stat": "Championship fairly close afterwards"
      }
     ],
-    "raw": 0.362,
+    "raw": 0.379,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -1353,13 +1353,13 @@
    "locality": "Budapest",
    "country": "Hungary",
    "laps": 70,
-   "score": 11,
+   "score": 13,
    "tier": "Snoozer",
-   "front_pct": 31,
-   "pack_pct": 18,
+   "front_pct": 30,
+   "pack_pct": 20,
    "action_meter": 1,
    "suspense_meter": 2,
-   "chaos_meter": 3,
+   "chaos_meter": 4,
    "advice": {
     "kind": "recap",
     "text": "Recap is enough"
@@ -1407,24 +1407,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": -0.45,
-      "pts": -0.072,
+      "z": -0.44,
+      "pts": -0.07,
       "stat": "0.83 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -1.04,
-      "pts": -0.114,
+      "z": -1.02,
+      "pts": -0.112,
       "stat": "1.7 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.48,
-      "pts": -0.048,
+      "z": -0.46,
+      "pts": -0.046,
       "stat": "0.33 passes per lap in the final quarter"
      },
      {
@@ -1439,47 +1439,47 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -0.83,
-      "pts": -0.058,
+      "z": -0.78,
+      "pts": -0.055,
       "stat": "Closest gap at the front late on: 7.9s. Winning margin: 15.1s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": -0.23,
-      "pts": -0.037,
+      "z": -0.22,
+      "pts": -0.035,
       "stat": "0 safety cars, 1 VSC, 3 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.41,
-      "pts": -0.029,
+      "z": -0.4,
+      "pts": -0.028,
       "stat": "Biggest climb by a top-six finisher: 4 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -0.11,
-      "pts": -0.006,
+      "z": -0.1,
+      "pts": -0.005,
       "stat": "3 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -0.73,
-      "pts": -0.044,
+      "z": -0.68,
+      "pts": -0.041,
       "stat": "Little title pressure"
      }
     ],
-    "raw": -0.44,
+    "raw": -0.425,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -1493,8 +1493,8 @@
    "laps": 72,
    "score": 78,
    "tier": "Worth It",
-   "front_pct": 24,
-   "pack_pct": 22,
+   "front_pct": 26,
+   "pack_pct": 24,
    "action_meter": 2,
    "suspense_meter": 2,
    "chaos_meter": 5,
@@ -1534,24 +1534,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": -0.41,
-      "pts": -0.066,
+      "z": -0.4,
+      "pts": -0.064,
       "stat": "0.88 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.34,
-      "pts": -0.037,
+      "z": -0.31,
+      "pts": -0.034,
       "stat": "2.6 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.48,
-      "pts": -0.048,
+      "z": -0.46,
+      "pts": -0.046,
       "stat": "0.33 passes per lap in the final quarter"
      },
      {
@@ -1566,8 +1566,8 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -0.99,
-      "pts": -0.069,
+      "z": -0.94,
+      "pts": -0.066,
       "stat": "Closest gap at the front late on: 10.7s. Winning margin: 11.5s"
      },
      {
@@ -1598,15 +1598,15 @@
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.08,
-      "pts": -0.065,
+      "z": -1.03,
+      "pts": -0.062,
       "stat": "Little title pressure"
      }
     ],
-    "raw": 0.15,
+    "raw": 0.163,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -1618,10 +1618,10 @@
    "locality": "Monza",
    "country": "Italy",
    "laps": 53,
-   "score": 82,
+   "score": 83,
    "tier": "Must Watch",
    "front_pct": 78,
-   "pack_pct": 84,
+   "pack_pct": 85,
    "action_meter": 4,
    "suspense_meter": 4,
    "chaos_meter": 5,
@@ -1665,24 +1665,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": 0.38,
-      "pts": 0.061,
+      "z": 0.39,
+      "pts": 0.062,
       "stat": "1.83 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.68,
-      "pts": -0.075,
+      "z": -0.66,
+      "pts": -0.073,
       "stat": "2.2 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": 0.25,
-      "pts": 0.025,
+      "z": 0.27,
+      "pts": 0.027,
       "stat": "1.07 passes per lap in the final quarter"
      },
      {
@@ -1697,47 +1697,47 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": 0.69,
-      "pts": 0.048,
+      "z": 0.71,
+      "pts": 0.05,
       "stat": "Closest gap at the front late on: 0.3s. Winning margin: 3.9s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": 0.67,
-      "pts": 0.107,
+      "z": 0.69,
+      "pts": 0.11,
       "stat": "1 safety car, 0 VSCs, 1 red flag, 3 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": 2.18,
-      "pts": 0.153,
+      "z": 2.21,
+      "pts": 0.155,
       "stat": "Biggest climb by a top-six finisher: 18 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": 0.52,
-      "pts": 0.026,
+      "z": 0.54,
+      "pts": 0.027,
       "stat": "4 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.35,
-      "pts": -0.081,
+      "z": -1.29,
+      "pts": -0.077,
       "stat": "Little title pressure"
      }
     ],
-    "raw": 0.289,
+    "raw": 0.308,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -1749,13 +1749,13 @@
    "locality": "Madrid",
    "country": "Spain",
    "laps": 57,
-   "score": 18,
+   "score": 20,
    "tier": "Snoozer",
    "front_pct": 67,
    "pack_pct": 11,
    "action_meter": 2,
    "suspense_meter": 4,
-   "chaos_meter": 1,
+   "chaos_meter": 2,
    "advice": {
     "kind": "recap",
     "text": "Recap is enough"
@@ -1805,16 +1805,16 @@
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.76,
-      "pts": -0.084,
+      "z": -0.74,
+      "pts": -0.081,
       "stat": "2.1 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": 0.05,
-      "pts": 0.005,
+      "z": 0.07,
+      "pts": 0.007,
       "stat": "0.87 passes per lap in the final quarter"
      },
      {
@@ -1829,47 +1829,47 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": 0.4,
-      "pts": 0.028,
+      "z": 0.43,
+      "pts": 0.03,
       "stat": "Closest gap at the front late on: 1.0s. Winning margin: 4.4s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": -0.84,
-      "pts": -0.134,
+      "z": -0.82,
+      "pts": -0.131,
       "stat": "0 safety cars, 1 VSC, 4 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.78,
-      "pts": -0.055,
+      "z": -0.77,
+      "pts": -0.054,
       "stat": "Biggest climb by a top-six finisher: 2 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": 1.15,
-      "pts": 0.057,
+      "z": 1.17,
+      "pts": 0.058,
       "stat": "5 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.7,
-      "pts": -0.102,
+      "z": -1.63,
+      "pts": -0.098,
       "stat": "Little title pressure"
      }
     ],
-    "raw": -0.397,
+    "raw": -0.382,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -1927,39 +1927,39 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": 0.21,
-      "pts": 0.034,
+      "z": 0.23,
+      "pts": 0.037,
       "stat": "1.63 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": 1.29,
-      "pts": 0.142,
+      "z": 1.31,
+      "pts": 0.144,
       "stat": "4.7 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": 0.87,
-      "pts": 0.087,
+      "z": 0.89,
+      "pts": 0.089,
       "stat": "1.69 passes per lap in the final quarter"
      },
      {
       "key": "front_fight",
       "label": "Fight at the front",
       "weight": 0.22,
-      "z": 0.61,
-      "pts": 0.134,
+      "z": 0.62,
+      "pts": 0.136,
       "stat": "0 lead changes on track, 5 passes for podium places, top three nose to tail (under a second) on about 85% of laps"
      },
      {
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": 2.49,
+      "z": 2.48,
       "pts": 0.174,
       "stat": "Closest gap at the front late on: 0.2s. Winning margin: 0.2s"
      },
@@ -1967,39 +1967,39 @@
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": 0.07,
-      "pts": 0.011,
+      "z": 0.09,
+      "pts": 0.014,
       "stat": "2 safety cars, 0 VSCs, 7 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": 0.89,
-      "pts": 0.062,
+      "z": 0.91,
+      "pts": 0.064,
       "stat": "Biggest climb by a top-six finisher: 11 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -0.74,
-      "pts": -0.037,
+      "z": -0.73,
+      "pts": -0.036,
       "stat": "2 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.35,
-      "pts": -0.081,
+      "z": -1.29,
+      "pts": -0.077,
       "stat": "Little title pressure"
      }
     ],
-    "raw": 0.527,
+    "raw": 0.543,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -2066,16 +2066,16 @@
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": 0.2,
-      "pts": 0.022,
+      "z": 0.22,
+      "pts": 0.024,
       "stat": "3.3 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": 0.32,
-      "pts": 0.032,
+      "z": 0.34,
+      "pts": 0.034,
       "stat": "1.14 passes per lap in the final quarter"
      },
      {
@@ -2090,23 +2090,23 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": 0.67,
-      "pts": 0.047,
+      "z": 0.69,
+      "pts": 0.048,
       "stat": "Closest gap at the front late on: 1.3s. Winning margin: 2.3s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": 1.57,
-      "pts": 0.251,
+      "z": 1.59,
+      "pts": 0.254,
       "stat": "2 safety cars, 1 VSC, 3 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.59,
+      "z": -0.58,
       "pts": -0.041,
       "stat": "Biggest climb by a top-six finisher: 3 places"
      },
@@ -2114,23 +2114,23 @@
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": 2.42,
-      "pts": 0.121,
+      "z": 2.44,
+      "pts": 0.122,
       "stat": "7 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.7,
-      "pts": -0.102,
+      "z": -1.63,
+      "pts": -0.098,
       "stat": "Little title pressure"
      }
     ],
-    "raw": 0.749,
+    "raw": 0.765,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -2142,9 +2142,9 @@
    "locality": "Marina Bay",
    "country": "Singapore",
    "laps": 62,
-   "score": 2,
+   "score": 4,
    "tier": "Snoozer",
-   "front_pct": 36,
+   "front_pct": 37,
    "pack_pct": 7,
    "action_meter": 1,
    "suspense_meter": 2,
@@ -2192,24 +2192,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": -0.66,
-      "pts": -0.106,
+      "z": -0.65,
+      "pts": -0.104,
       "stat": "0.58 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.85,
-      "pts": -0.093,
+      "z": -0.83,
+      "pts": -0.091,
       "stat": "1.9 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.13,
-      "pts": -0.013,
+      "z": -0.11,
+      "pts": -0.011,
       "stat": "0.69 passes per lap in the final quarter"
      },
      {
@@ -2224,16 +2224,16 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -0.51,
-      "pts": -0.036,
+      "z": -0.46,
+      "pts": -0.032,
       "stat": "Closest gap at the front late on: 7.3s. Winning margin: 7.3s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": -0.53,
-      "pts": -0.085,
+      "z": -0.52,
+      "pts": -0.083,
       "stat": "0 safety cars, 2 VSCs, 4 retirements"
      },
      {
@@ -2248,23 +2248,23 @@
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -0.11,
-      "pts": -0.006,
+      "z": -0.1,
+      "pts": -0.005,
       "stat": "3 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.7,
-      "pts": -0.102,
+      "z": -1.63,
+      "pts": -0.098,
       "stat": "Little title pressure"
      }
     ],
-    "raw": -0.585,
+    "raw": -0.569,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -2276,9 +2276,9 @@
    "locality": "Austin",
    "country": "USA",
    "laps": 56,
-   "score": 16,
+   "score": 17,
    "tier": "Snoozer",
-   "front_pct": 16,
+   "front_pct": 17,
    "pack_pct": 9,
    "action_meter": 1,
    "suspense_meter": 1,
@@ -2323,24 +2323,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": -0.26,
-      "pts": -0.042,
+      "z": -0.25,
+      "pts": -0.04,
       "stat": "1.06 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -1.33,
-      "pts": -0.146,
+      "z": -1.3,
+      "pts": -0.143,
       "stat": "1.3 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.03,
-      "pts": -0.003,
+      "z": -0.01,
+      "pts": -0.001,
       "stat": "0.79 passes per lap in the final quarter"
      },
      {
@@ -2355,23 +2355,23 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -1.13,
-      "pts": -0.079,
+      "z": -1.07,
+      "pts": -0.075,
       "stat": "Closest gap at the front late on: 13.1s. Winning margin: 13.1s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": 0.07,
-      "pts": 0.011,
+      "z": 0.09,
+      "pts": 0.014,
       "stat": "0 safety cars, 2 VSCs, 3 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.59,
+      "z": -0.58,
       "pts": -0.041,
       "stat": "Biggest climb by a top-six finisher: 3 places"
      },
@@ -2379,23 +2379,23 @@
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": 0.52,
-      "pts": 0.026,
+      "z": 0.54,
+      "pts": 0.027,
       "stat": "4 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.7,
-      "pts": -0.102,
+      "z": -1.63,
+      "pts": -0.098,
       "stat": "Little title pressure"
      }
     ],
-    "raw": -0.413,
+    "raw": -0.395,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -2407,10 +2407,10 @@
    "locality": "Mexico City",
    "country": "Mexico",
    "laps": 71,
-   "score": 60,
+   "score": 61,
    "tier": "Worth It",
    "front_pct": 93,
-   "pack_pct": 44,
+   "pack_pct": 43,
    "action_meter": 2,
    "suspense_meter": 5,
    "chaos_meter": 5,
@@ -2464,24 +2464,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": -0.68,
-      "pts": -0.109,
+      "z": -0.67,
+      "pts": -0.107,
       "stat": "0.55 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": 0.3,
-      "pts": 0.033,
+      "z": 0.32,
+      "pts": 0.035,
       "stat": "3.4 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.76,
-      "pts": -0.076,
+      "z": -0.74,
+      "pts": -0.074,
       "stat": "0.06 passes per lap in the final quarter"
      },
      {
@@ -2504,39 +2504,39 @@
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": 0.97,
-      "pts": 0.155,
+      "z": 0.99,
+      "pts": 0.158,
       "stat": "1 safety car, 1 VSC, 1 red flag, 5 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": -0.41,
-      "pts": -0.029,
+      "z": -0.4,
+      "pts": -0.028,
       "stat": "Biggest climb by a top-six finisher: 4 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -0.74,
-      "pts": -0.037,
+      "z": -0.73,
+      "pts": -0.036,
       "stat": "2 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.7,
-      "pts": -0.102,
+      "z": -1.63,
+      "pts": -0.098,
       "stat": "Little title pressure"
      }
     ],
-    "raw": -0.099,
+    "raw": -0.085,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -2548,13 +2548,13 @@
    "locality": "S\u00e3o Paulo",
    "country": "Brazil",
    "laps": 71,
-   "score": 40,
+   "score": 43,
    "tier": "Worth It",
-   "front_pct": 20,
-   "pack_pct": 82,
+   "front_pct": 22,
+   "pack_pct": 83,
    "action_meter": 3,
-   "suspense_meter": 1,
-   "chaos_meter": 3,
+   "suspense_meter": 2,
+   "chaos_meter": 4,
    "advice": {
     "kind": "full",
     "text": "Watch the whole thing"
@@ -2603,24 +2603,24 @@
       "key": "action",
       "label": "On-track passing",
       "weight": 0.16,
-      "z": -0.06,
-      "pts": -0.01,
+      "z": -0.05,
+      "pts": -0.008,
       "stat": "1.30 passes per green-flag lap"
      },
      {
       "key": "battles",
       "label": "Wheel-to-wheel running",
       "weight": 0.11,
-      "z": -0.58,
-      "pts": -0.064,
+      "z": -0.56,
+      "pts": -0.062,
       "stat": "2.3 cars within a second of the car ahead, per lap"
      },
      {
       "key": "late_action",
       "label": "Late-race passing",
       "weight": 0.1,
-      "z": -0.21,
-      "pts": -0.021,
+      "z": -0.19,
+      "pts": -0.019,
       "stat": "0.61 passes per lap in the final quarter"
      },
      {
@@ -2635,31 +2635,31 @@
       "key": "finish",
       "label": "Closeness of the finish",
       "weight": 0.07,
-      "z": -1.12,
-      "pts": -0.078,
+      "z": -1.06,
+      "pts": -0.074,
       "stat": "Closest gap at the front late on: 11.0s. Winning margin: 14.6s"
      },
      {
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": -0.23,
-      "pts": -0.037,
+      "z": -0.22,
+      "pts": -0.035,
       "stat": "0 safety cars, 0 VSCs, 1 retirement, rain"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": 2.37,
-      "pts": 0.166,
+      "z": 2.4,
+      "pts": 0.168,
       "stat": "Biggest climb by a top-six finisher: 19 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -1.38,
+      "z": -1.37,
       "pts": -0.069,
       "stat": "Everyone in the top ten ran the same tyre strategy"
      },
@@ -2667,15 +2667,15 @@
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.7,
-      "pts": -0.102,
+      "z": -1.63,
+      "pts": -0.098,
       "stat": "Little title pressure"
      }
     ],
-    "raw": -0.237,
+    "raw": -0.218,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
     ]
    }
   },
@@ -2772,44 +2772,176 @@
       "key": "chaos",
       "label": "Chaos",
       "weight": 0.16,
-      "z": -0.53,
-      "pts": -0.085,
+      "z": -0.52,
+      "pts": -0.083,
       "stat": "1 safety car, 0 VSCs, 3 retirements"
      },
      {
       "key": "comeback",
       "label": "Comeback drives",
       "weight": 0.07,
-      "z": 1.44,
-      "pts": 0.101,
+      "z": 1.47,
+      "pts": 0.103,
       "stat": "Biggest climb by a top-six finisher: 14 places"
      },
      {
       "key": "strategy",
       "label": "Strategy variety",
       "weight": 0.05,
-      "z": -0.74,
-      "pts": -0.037,
+      "z": -0.73,
+      "pts": -0.036,
       "stat": "2 different tyre strategies in the top ten"
      },
      {
       "key": "stakes",
       "label": "Title stakes",
       "weight": 0.06,
-      "z": -1.7,
-      "pts": -0.102,
+      "z": -1.63,
+      "pts": -0.098,
       "stat": "Little title pressure"
      }
     ],
-    "raw": 1.476,
+    "raw": 1.486,
     "raw_range": [
-     -0.585,
-     1.476
+     -0.694,
+     1.486
+    ]
+   }
+  },
+  {
+   "round": "22",
+   "session_key": 11428,
+   "name": "Qatar Grand Prix",
+   "date": "2026-11-29",
+   "locality": "Lusail",
+   "country": "Qatar",
+   "laps": 57,
+   "score": 2,
+   "tier": "Snoozer",
+   "front_pct": 9,
+   "pack_pct": 13,
+   "action_meter": 1,
+   "suspense_meter": 1,
+   "chaos_meter": 2,
+   "advice": {
+    "kind": "recap",
+    "text": "Recap is enough"
+   },
+   "intensity_profile": [
+    4.5,
+    6.0,
+    6.0,
+    4.0,
+    5.0,
+    3.0,
+    9.0,
+    5.0,
+    4.0,
+    1.0,
+    1.0,
+    3.0,
+    0.0,
+    2.5,
+    4.0,
+    3.0,
+    6.5,
+    0.0,
+    2.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "detail": {
+    "factors": [
+     {
+      "key": "action",
+      "label": "On-track passing",
+      "weight": 0.16,
+      "z": -0.49,
+      "pts": -0.078,
+      "stat": "0.77 passes per green-flag lap"
+     },
+     {
+      "key": "battles",
+      "label": "Wheel-to-wheel running",
+      "weight": 0.11,
+      "z": -1.0,
+      "pts": -0.11,
+      "stat": "1.7 cars within a second of the car ahead, per lap"
+     },
+     {
+      "key": "late_action",
+      "label": "Late-race passing",
+      "weight": 0.1,
+      "z": -0.8,
+      "pts": -0.08,
+      "stat": "0.00 passes per lap in the final quarter"
+     },
+     {
+      "key": "front_fight",
+      "label": "Fight at the front",
+      "weight": 0.22,
+      "z": -0.03,
+      "pts": -0.007,
+      "stat": "2 lead changes on track, 5 passes for podium places, top three nose to tail (under a second) on about 26% of laps"
+     },
+     {
+      "key": "finish",
+      "label": "Closeness of the finish",
+      "weight": 0.07,
+      "z": -1.61,
+      "pts": -0.113,
+      "stat": "Closest gap at the front late on: 19.7s. Winning margin: 31.5s"
+     },
+     {
+      "key": "chaos",
+      "label": "Chaos",
+      "weight": 0.16,
+      "z": -0.82,
+      "pts": -0.131,
+      "stat": "0 safety cars, 1 VSC, 3 retirements"
+     },
+     {
+      "key": "comeback",
+      "label": "Comeback drives",
+      "weight": 0.07,
+      "z": -0.58,
+      "pts": -0.041,
+      "stat": "Biggest climb by a top-six finisher: 3 places"
+     },
+     {
+      "key": "strategy",
+      "label": "Strategy variety",
+      "weight": 0.05,
+      "z": -0.73,
+      "pts": -0.036,
+      "stat": "2 different tyre strategies in the top ten"
+     },
+     {
+      "key": "stakes",
+      "label": "Title stakes",
+      "weight": 0.06,
+      "z": -1.63,
+      "pts": -0.098,
+      "stat": "Little title pressure"
+     }
+    ],
+    "raw": -0.694,
+    "raw_range": [
+     -0.694,
+     1.486
     ]
    }
   }
  ],
- "baseline_races": 45,
+ "baseline_races": 46,
  "baseline_years": [
   2025,
   2026
