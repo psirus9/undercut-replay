@@ -118,7 +118,7 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 800; font-stretch: 110%
   .hero-grid .verdict-top { position: relative; display: block; }
   .verdict-top .score { position: absolute; top: 0; right: 0; display: flex; align-items: baseline; gap: 8px; }
   .verdict-top .score b { display: inline; font-size: 20px; }
-  .hero-grid .verdict-tier { font-size: min(calc((100vw - 92px) / 9.2), 56px); white-space: nowrap; margin-top: 12px; }
+  .hero-grid .verdict-tier { font-size: min(calc((100vw - 92px) / 9.2), 56px, 14cqw); white-space: nowrap; margin-top: 12px; }
   .hero-grid .circuit h2 { overflow-wrap: anywhere; }
   .verdict-top > div:first-child { min-width: 0; }
 }
@@ -136,6 +136,9 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 800; font-stretch: 110%
 .verdict-top { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
 .verdict-tier { font-family: var(--f-display); font-style: italic; font-weight: 700; font-weight: 900; font-stretch: 125%; font-size: clamp(46px, 7.4vw, 76px); line-height: .88; text-transform: uppercase; color: var(--tier-ink); letter-spacing: -.02em; }
 .score { text-align: right; flex: none; }
+/* Size the verdict word to the space beside the score, not the window: Mac fonts render it wider and pushed the score off the card. */
+.verdict-top > div:first-child { flex: 1; min-width: 0; container-type: inline-size; }
+.verdict-top .verdict-tier { font-size: min(clamp(46px, 7.4vw, 76px), 14cqw); }
 .score b { display: block; font-family: var(--f-mono); font-size: 30px; font-weight: 600; line-height: 1; color: var(--fg); font-variant-numeric: tabular-nums; }
 .verdict-top.pending { flex-direction: column; align-items: stretch; gap: 14px; }
 .verdict-top.pending .score { position: static; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; text-align: left; border: 1px dashed var(--grid); padding: 10px 14px; }
